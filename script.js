@@ -21,7 +21,7 @@ document.querySelectorAll('a[href^="#"]').forEach(anchor => {
 
 // 3. Scroll Reveal Animation
 const observerOptions = {
-    threshold: 0.1
+    threshold: 0.01
 };
 
 const observer = new IntersectionObserver((entries) => {
