@@ -13,18 +13,6 @@ window.PORTFOLIO_PROJECTS = [
         // Set your hosted Render/Railway URL below (e.g. "https://india-trade-dashboard.onrender.com") to embed live on amanjha.in:
         liveUrl: "",
         featured: true
-    },
-    {
-        slug: "expansion-tracker",
-        category: "Market Intelligence • Python & Streamlit",
-        title: "Company Expansion Tracker",
-        summary: "Automates market growth signal detection using Python and NewsAPI—capturing funding rounds and office openings for strategy and B2B sales teams.",
-        impact: "Reduces manual company expansion research time for strategy teams by approximately 70%.",
-        tags: ["Python", "Streamlit", "NewsAPI", "Automation"],
-        pagePath: "projects/expansion-tracker.html",
-        repoUrl: "https://github.com/amangjhadbg-dev/expansion-tracker",
-        liveUrl: "https://expansion-tracker-bupmprc93c5hphypekzxgd.streamlit.app/?embed=true",
-        featured: true
     }
 ];
 
