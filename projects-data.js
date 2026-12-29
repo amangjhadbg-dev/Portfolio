@@ -3,15 +3,15 @@
 window.PORTFOLIO_PROJECTS = [
     {
         slug: "india-trade-dashboard",
-        category: "Trade Analytics • Flask & SQLite",
+        category: "Trade Analytics • Flask & PostgreSQL",
         title: "India Trade Intelligence Dashboard",
-        summary: "S&P Global GTA-aligned Import & Export analytics platform with a 2-sheet Excel paste admin backend, fiscal-year range tracking, unit value realization (₹/Unit), contribution funnels, and PDF reporting.",
-        impact: "Separates Export (Emerald) and Import (Amber) flows cleanly, prevents mixing incompatible units (KGS vs NOS), and lets non-technical teams publish 12,000+ HSCode rows directly via Excel copy-paste.",
-        tags: ["Python", "Flask", "SQLite", "Chart.js", "HSCode Analytics"],
+        summary: "S&P Global GTA-aligned Import & Export analytics platform with fiscal-year range tracking, unit value realization (₹/Unit), contribution funnels, Import vs. Export balance comparisons, and PDF reporting.",
+        impact: "Separates Export (Emerald) and Import (Amber) flows cleanly, prevents mixing incompatible units (KGS vs NOS), and compares 12,000+ HSCode commodities across multi-year financial ranges.",
+        tags: ["Python", "Flask", "PostgreSQL", "Chart.js", "HSCode Analytics"],
         pagePath: "projects/india-trade-dashboard.html",
         repoUrl: "https://github.com/amangjhadbg-dev/trade-dashboard",
-        // Set your hosted Render/Railway URL below (e.g. "https://india-trade-dashboard.onrender.com") to embed live on amanjha.in:
-        liveUrl: "https://trade-dashboard-34ea.onrender.com",
+        // Custom subdomain mapped to Render via CNAME:
+        liveUrl: "https://tradedashboard.amanjha.in",
         featured: true
     }
 ];
