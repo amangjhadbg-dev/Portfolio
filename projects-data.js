@@ -48,7 +48,6 @@ window.renderProjectCards = function (containerId, options) {
                 </div>
                 <div class="project-actions">
                     <a href="${basePath}${p.pagePath}" class="btn-primary">Open Project</a>
-                    <a href="${p.repoUrl}" target="_blank" rel="noopener noreferrer" class="btn-secondary">GitHub Repo</a>
                 </div>
             </article>`;
         })
