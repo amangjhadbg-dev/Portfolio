@@ -10,8 +10,8 @@ window.PORTFOLIO_PROJECTS = [
         tags: ["Python", "Flask", "PostgreSQL", "Chart.js", "HSCode Analytics"],
         pagePath: "projects/india-trade-dashboard.html",
         repoUrl: "https://github.com/amangjhadbg-dev/trade-dashboard",
-        // Custom subdomain mapped to Render via CNAME:
-        liveUrl: "https://tradedashboard.amanjha.in",
+        // Active hosted Render URL (switch to https://tradedashboard.amanjha.in once DNS CNAME is added):
+        liveUrl: "https://trade-dashboard-34ea.onrender.com",
         featured: true
     }
 ];
