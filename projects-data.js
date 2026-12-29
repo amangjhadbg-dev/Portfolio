@@ -5,7 +5,7 @@ window.PORTFOLIO_PROJECTS = [
         slug: "india-trade-dashboard",
         category: "Trade Analytics • Flask & PostgreSQL",
         title: "India Trade Intelligence Dashboard",
-        summary: "S&P Global GTA-aligned Import & Export analytics platform with fiscal-year range tracking, unit value realization (₹/Unit), contribution funnels, Import vs. Export balance comparisons, and PDF reporting.",
+        summary: "India Import & Export analytics platform with fiscal-year range tracking, unit value realization (₹/Unit), contribution funnels, Import vs. Export balance comparisons, and PDF reporting.",
         impact: "Separates Export (Emerald) and Import (Amber) flows cleanly, prevents mixing incompatible units (KGS vs NOS), and compares 12,000+ HSCode commodities across multi-year financial ranges.",
         tags: ["Python", "Flask", "PostgreSQL", "Chart.js", "HSCode Analytics"],
         pagePath: "projects/india-trade-dashboard.html",
@@ -16,13 +16,14 @@ window.PORTFOLIO_PROJECTS = [
     },
     {
         slug: "custom-crm-software",
-        category: "B2C Operations • React, TypeScript & PostgreSQL",
+        category: "CRM Platform",
         title: "Custom CRM Software",
-        summary: "Excel-style B2C operations CRM featuring spreadsheet-grade lead grids, column filtering, custom fields, Outlook/Google/Zoho email sync, WhatsApp & dialer workflows, and role-based analytics.",
-        impact: "Combines spreadsheet speed with multi-tenant SaaS access control, automated activity logging, product catalog tracking, and unified omnichannel follow-ups.",
-        tags: ["React", "TypeScript", "Node.js", "PostgreSQL", "Excel Grid"],
+        summary: "Excel-style CRM platform featuring spreadsheet lead grids, column filtering, custom fields, Outlook/Google/Zoho email sync, WhatsApp & dialer workflows, and team performance analytics.",
+        impact: "Combines spreadsheet speed with role-based access control, automated activity logging, product catalog tracking, and unified omnichannel follow-ups.",
+        tags: ["Lead Grid", "Omnichannel Email", "WhatsApp & Dialer", "Analytics"],
         pagePath: "projects/custom-crm-software.html",
         liveUrl: "https://b2c-crm-software.amanjha.in",
+        liveLabel: "Login / Open App ↗",
         featured: true
     }
 ];
@@ -46,6 +47,9 @@ window.renderProjectCards = function (containerId, options) {
             const statusBadge = p.liveUrl
                 ? `<span class="project-status live">${p.statusLabel || "Live App"}</span>`
                 : `<span class="project-status ready">${p.statusLabel || "Full-Stack System"}</span>`;
+            const liveAction = p.liveUrl
+                ? `<a href="${p.liveUrl}" target="_blank" rel="noopener noreferrer" class="btn-secondary">${p.liveLabel || "Open Live App ↗"}</a>`
+                : "";
             return `
             <article class="project-card">
                 <div>
@@ -59,6 +63,7 @@ window.renderProjectCards = function (containerId, options) {
                 </div>
                 <div class="project-actions">
                     <a href="${basePath}${p.pagePath}" class="btn-primary">Open Project</a>
+                    ${liveAction}
                 </div>
             </article>`;
         })
