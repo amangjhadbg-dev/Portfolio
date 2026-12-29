@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Projects | Aman Kumar Jha</title>
+    <meta name="description" content="Explore data analytics, market intelligence, and Python-powered projects by Aman Kumar Jha.">
+    <link rel="canonical" href="https://amanjha.in/projects.html">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Poppins:wght@600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="index.html" class="logo">Aman<span>Jha</span></a>
+            <ul class="nav-links">
+                <li><a href="index.html#about">About</a></li>
+                <li><a href="index.html#experience">Experience</a></li>
+                <li><a href="projects.html" style="color: var(--gold-bright);">Projects</a></li>
+                <li><a href="index.html#skills">Skills</a></li>
+                <li><a href="secret-sauce.html">Secret Sauce</a></li>
+                <li><a href="index.html#contact">Contact</a></li>
+            </ul>
+            <button class="mobile-menu-btn" aria-label="Toggle menu">☰</button>
+        </div>
+    </nav>
+
+    <section class="project-hero">
+        <div class="container">
+            <span class="hero-eyebrow">Projects Portfolio</span>
+            <h1 style="font-family: 'Poppins', sans-serif; font-size: 2.6rem; color: var(--text-white); margin-bottom: 0.75rem;">
+                Analytics &amp; Strategic Tools
+            </h1>
+            <p class="hero-lead" style="margin-bottom: 1rem;">
+                Production dashboards, trade intelligence platforms, and automated research tools built with Python, SQL, and modern web tech.
+            </p>
+            <a href="index.html" class="btn-secondary">← Back to Home</a>
+        </div>
+    </section>
+
+    <section class="section-light" style="padding: 3.5rem 2rem;">
+        <div class="container">
+            <div class="projects-grid" id="allProjectsGrid"></div>
+        </div>
+    </section>
+
+    <footer>
+        <p style="margin-bottom: 0.4rem;">&copy; 2026 Aman Kumar Jha. All rights reserved.</p>
+        <p>Strategic Business &amp; Data Analytics Portfolio</p>
+    </footer>
+
+    <script src="projects-data.js"></script>
+    <script>
+        window.renderProjectCards("allProjectsGrid", { basePath: "" });
+    </script>
+    <script src="script.js"></script>
+</body>
+</html>

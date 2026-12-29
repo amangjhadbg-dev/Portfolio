@@ -4,19 +4,29 @@
       xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
       xsi:schemaLocation="http://www.sitemaps.org/schemas/sitemap/0.9
             http://www.sitemaps.org/schemas/sitemap/0.9/sitemap.xsd">
-<!-- created with Free Online Sitemap Generator www.xml-sitemaps.com -->
-
-
 <url>
   <loc>https://amanjha.in/</loc>
-  <lastmod>2026-02-11T19:02:33+00:00</lastmod>
+  <lastmod>2026-12-29T10:00:00+00:00</lastmod>
   <priority>1.00</priority>
+</url>
+<url>
+  <loc>https://amanjha.in/projects.html</loc>
+  <lastmod>2026-12-29T10:00:00+00:00</lastmod>
+  <priority>0.90</priority>
+</url>
+<url>
+  <loc>https://amanjha.in/projects/india-trade-dashboard.html</loc>
+  <lastmod>2026-12-29T10:00:00+00:00</lastmod>
+  <priority>0.85</priority>
+</url>
+<url>
+  <loc>https://amanjha.in/projects/expansion-tracker.html</loc>
+  <lastmod>2026-12-29T10:00:00+00:00</lastmod>
+  <priority>0.85</priority>
 </url>
 <url>
   <loc>https://amanjha.in/secret-sauce.html</loc>
   <lastmod>2026-02-11T19:02:33+00:00</lastmod>
   <priority>0.80</priority>
 </url>
-
-
 </urlset>

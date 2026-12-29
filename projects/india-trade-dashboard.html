@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>India Trade Intelligence Dashboard | Projects — Aman Kumar Jha</title>
+    <meta name="description" content="S&P Global GTA-aligned India Import & Export Trade Intelligence Dashboard with a 2-sheet Excel Admin Backend.">
+    <link rel="canonical" href="https://amanjha.in/projects/india-trade-dashboard.html">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Poppins:wght@600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="../index.html" class="logo">Aman<span>Jha</span></a>
+            <ul class="nav-links">
+                <li><a href="../index.html#about">About</a></li>
+                <li><a href="../index.html#experience">Experience</a></li>
+                <li><a href="../projects.html" style="color: var(--gold-bright);">Projects</a></li>
+                <li><a href="../index.html#skills">Skills</a></li>
+                <li><a href="../secret-sauce.html">Secret Sauce</a></li>
+                <li><a href="../index.html#contact">Contact</a></li>
+            </ul>
+            <button class="mobile-menu-btn" aria-label="Toggle menu">☰</button>
+        </div>
+    </nav>
+
+    <section class="project-hero">
+        <div class="container">
+            <span class="hero-eyebrow">Trade Analytics • Flask &amp; SQLite</span>
+            <h1 style="font-family: 'Poppins', sans-serif; font-size: 2.5rem; color: var(--text-white); margin-bottom: 0.75rem;">
+                India Trade Intelligence Dashboard
+            </h1>
+            <p class="hero-lead" style="margin-bottom: 1.5rem;">
+                An HS-code merchandise trade intelligence platform modeled on S&amp;P Global's Global Trade Atlas (GTA), pairing a goal-first public analytics dashboard with a 2-sheet Excel-paste admin backend.
+            </p>
+            <div class="project-actions">
+                <a href="../projects.html" class="btn-secondary">← All Projects</a>
+                <a href="https://github.com/amangjhadbg-dev/trade-dashboard" target="_blank" rel="noopener noreferrer" class="btn-secondary">GitHub Repository</a>
+                <a id="openLiveBtn" href="#" target="_blank" rel="noopener noreferrer" class="btn-primary" style="display: none;">Open Fullscreen App</a>
+            </div>
+        </div>
+    </section>
+
+    <section class="section-light" style="padding: 3rem 2rem;">
+        <div class="container">
+            <div id="liveEmbedContainer"></div>
+
+            <div class="cards-grid-2" style="margin-top: 2rem;">
+                <div class="feature-card">
+                    <h3>1. Contribution Funnel &amp; Market Share</h3>
+                    <p>Breaks down trade value across Total Flow → Category → Sub-category → HSCode Commodity with interactive donut drill-downs and percentage shares.</p>
+                </div>
+                <div class="feature-card">
+                    <h3>2. Unit Value Realization (₹ / Unit)</h3>
+                    <p>Computes implied average price per unit (Value ÷ Quantity) while keeping incompatible units (KGS, NOS, TON) strictly separated.</p>
+                </div>
+                <div class="feature-card">
+                    <h3>3. Color-Coded Flows &amp; PDF Reports</h3>
+                    <p>Distinct Emerald (Export) and Amber (Import) visual themes eliminate ambiguity, paired with A4 landscape PDF print reports.</p>
+                </div>
+                <div class="feature-card">
+                    <h3>4. Excel-Like 2-Sheet Admin Backend</h3>
+                    <p>Protected <code>/admin</code> workbook with separate Import and Export sheets for instant Ctrl+V Excel copy-paste, preview validation, and snapshot rollback.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <p style="margin-bottom: 0.4rem;">&copy; 2026 Aman Kumar Jha. All rights reserved.</p>
+        <p>Strategic Business &amp; Data Analytics Portfolio</p>
+    </footer>
+
+    <script src="../projects-data.js"></script>
+    <script>
+        (function () {
+            const proj = (window.PORTFOLIO_PROJECTS || []).find((p) => p.slug === "india-trade-dashboard");
+            const container = document.getElementById("liveEmbedContainer");
+            const openBtn = document.getElementById("openLiveBtn");
+
+            if (proj && proj.liveUrl) {
+                openBtn.href = proj.liveUrl;
+                openBtn.style.display = "inline-flex";
+                container.innerHTML = `
+                    <div class="project-embed-wrap">
+                        <iframe src="${proj.liveUrl}" width="100%" height="820px" frameborder="0" style="display:block;"></iframe>
+                    </div>`;
+            } else {
+                container.innerHTML = `
+                    <div class="deploy-notice-card">
+                        <h3>Connect Your Live Python Backend</h3>
+                        <p style="color: var(--text-body); margin-bottom: 1.25rem; line-height: 1.7;">
+                            Because <strong>amanjha.in</strong> runs on static GitHub Pages, the Flask + SQLite backend is packaged with <code>render.yaml</code> and <code>wsgi.py</code> in your repository for 1-click cloud hosting. Deploy it to Render and add the URL to <code>projects-data.js</code> (<code>liveUrl</code>) to embed the live interactive dashboard right here.
+                        </p>
+                        <div class="project-actions">
+                            <a href="https://render.com/deploy?repo=https://github.com/amangjhadbg-dev/trade-dashboard" target="_blank" rel="noopener noreferrer" class="btn-primary">Deploy Backend to Render</a>
+                            <a href="https://github.com/amangjhadbg-dev/trade-dashboard" target="_blank" rel="noopener noreferrer" class="btn-secondary">View Source &amp; render.yaml</a>
+                        </div>
+                    </div>`;
+            }
+        })();
+    </script>
+    <script src="../script.js"></script>
+</body>
+</html>

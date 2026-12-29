@@ -207,29 +207,15 @@
 
     <section id="projects" class="section-light">
         <div class="container">
-            <div class="section-header">
-                <h2 class="section-title">Projects</h2>
-                <p class="section-subtitle">Live Market Intelligence &amp; Python-driven Strategic Tools</p>
+            <div class="section-header" style="display:flex;justify-content:space-between;align-items:flex-end;gap:1rem;flex-wrap:wrap;">
+                <div>
+                    <h2 class="section-title">Projects</h2>
+                    <p class="section-subtitle">Live Market Intelligence &amp; Python-driven Strategic Tools</p>
+                </div>
+                <a href="projects.html" class="btn-secondary">View All Projects →</a>
             </div>
 
-            <div class="project-embed-wrap">
-                <iframe
-                    src="https://expansion-tracker-bupmprc93c5hphypekzxgd.streamlit.app/?embed=true"
-                    width="100%"
-                    height="800px"
-                    frameborder="0"
-                    style="display: block;">
-                </iframe>
-            </div>
-
-            <div class="impact-box">
-                <h4>Operational Impact</h4>
-                <p>
-                    This <strong>Company Expansion Tracker</strong> automates the identification of market growth signals.
-                    By utilizing <strong>Python</strong> and <strong>NewsAPI</strong>, it captures real-time data on funding rounds and
-                    office openings, reducing manual research time for strategy teams by approximately 70%.
-                </p>
-            </div>
+            <div class="projects-grid" id="featuredProjectsGrid"></div>
         </div>
     </section>
 
@@ -292,6 +278,10 @@
         <p>Strategic Business &amp; Data Analytics Portfolio</p>
     </footer>
 
+    <script src="projects-data.js"></script>
+    <script>
+        window.renderProjectCards("featuredProjectsGrid", { basePath: "", onlyFeatured: true });
+    </script>
     <script src="script.js"></script>
 </body>
 </html>
