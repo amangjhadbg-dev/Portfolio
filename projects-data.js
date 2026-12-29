@@ -22,8 +22,7 @@ window.PORTFOLIO_PROJECTS = [
         impact: "Combines spreadsheet speed with multi-tenant SaaS access control, automated activity logging, product catalog tracking, and unified omnichannel follow-ups.",
         tags: ["React", "TypeScript", "Node.js", "PostgreSQL", "Excel Grid"],
         pagePath: "projects/custom-crm-software.html",
-        statusLabel: "Full-Stack System",
-        liveUrl: "",
+        liveUrl: "https://b2c-crm-software.amanjha.in",
         featured: true
     }
 ];
