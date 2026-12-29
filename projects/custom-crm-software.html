@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Custom CRM Software | Projects — Aman Kumar Jha</title>
+    <meta name="description" content="B2C Excel-style Custom CRM Software with spreadsheet lead management, omnichannel email/WhatsApp/calling workflows, and role-based analytics.">
+    <link rel="canonical" href="https://amanjha.in/projects/custom-crm-software.html">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Poppins:wght@600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="../index.html" class="logo">Aman<span>Jha</span></a>
+            <ul class="nav-links">
+                <li><a href="../index.html#about">About</a></li>
+                <li><a href="../index.html#experience">Experience</a></li>
+                <li><a href="../projects.html" style="color: var(--gold-bright);">Projects</a></li>
+                <li><a href="../index.html#skills">Skills</a></li>
+                <li><a href="../secret-sauce.html">Secret Sauce</a></li>
+                <li><a href="../index.html#contact">Contact</a></li>
+            </ul>
+            <button class="mobile-menu-btn" aria-label="Toggle menu">☰</button>
+        </div>
+    </nav>
+
+    <section class="project-hero">
+        <div class="container">
+            <span class="hero-eyebrow">B2C Operations • React, TypeScript &amp; PostgreSQL</span>
+            <h1 style="font-family: 'Poppins', sans-serif; font-size: 2.5rem; color: var(--text-white); margin-bottom: 0.75rem;">
+                Custom CRM Software
+            </h1>
+            <p class="hero-lead" style="margin-bottom: 1.5rem;">
+                A full-stack B2C operations CRM engineered around an Excel-grade interactive grid—unifying lead pipelines, custom columns, Outlook/Google/Zoho mailbox sync, WhatsApp campaigns, telephony, and team performance analytics.
+            </p>
+            <div class="project-actions">
+                <a href="../projects.html" class="btn-secondary">← All Projects</a>
+                <a id="openLiveBtn" href="#" target="_blank" rel="noopener noreferrer" class="btn-primary" style="display: none;">Open Fullscreen App</a>
+            </div>
+        </div>
+    </section>
+
+    <section class="section-light" style="padding: 3rem 2rem;">
+        <div class="container">
+            <div id="liveEmbedContainer"></div>
+
+            <div class="cards-grid-2" style="margin-top: 2rem;">
+                <div class="feature-card">
+                    <h3>1. Excel-Grade Lead &amp; Pipeline Grid</h3>
+                    <p>Inline cell editing, column-level filtering, custom lists, bulk XLSX import/export, and dynamic custom columns tailored for high-volume B2C sales teams.</p>
+                </div>
+                <div class="feature-card">
+                    <h3>2. Omnichannel Email, WhatsApp &amp; Calling</h3>
+                    <p>Integrates Google, Microsoft Outlook, and Zoho mail alongside reusable email templates, WhatsApp campaign workflows, and a built-in calling &amp; dialer panel.</p>
+                </div>
+                <div class="feature-card">
+                    <h3>3. My Work, Calendar &amp; Product Catalog</h3>
+                    <p>Daily follow-up scheduling, task tracking, and a centralized master product catalog linked directly to active customer conversations.</p>
+                </div>
+                <div class="feature-card">
+                    <h3>4. Multi-Tenant RBAC &amp; Activity Analytics</h3>
+                    <p>Role-based team access, super-admin tenant management, complete audit activity logs, and real-time conversion and operational performance dashboards.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <p style="margin-bottom: 0.4rem;">&copy; 2026 Aman Kumar Jha. All rights reserved.</p>
+        <p>Strategic Business &amp; Data Analytics Portfolio</p>
+    </footer>
+
+    <script src="../projects-data.js"></script>
+    <script>
+        (function () {
+            const proj = (window.PORTFOLIO_PROJECTS || []).find((p) => p.slug === "custom-crm-software");
+            const container = document.getElementById("liveEmbedContainer");
+            const openBtn = document.getElementById("openLiveBtn");
+
+            if (proj && proj.liveUrl) {
+                openBtn.href = proj.liveUrl;
+                openBtn.style.display = "inline-flex";
+                container.innerHTML = `
+                    <div class="project-embed-wrap">
+                        <iframe src="${proj.liveUrl}" width="100%" height="820px" frameborder="0" style="display:block;"></iframe>
+                    </div>`;
+            } else {
+                container.innerHTML = `
+                    <div class="deploy-notice-card">
+                        <h3>Custom CRM Platform</h3>
+                        <p style="color: var(--text-body); line-height: 1.7;">
+                            Built with a React + TypeScript + Tailwind frontend and a Node.js + Express + PostgreSQL/SQLite backend, this custom B2C operations CRM pairs an Excel-like lead grid with connected email, WhatsApp, and telephony workflows.
+                        </p>
+                    </div>`;
+            }
+        })();
+    </script>
+    <script src="../script.js"></script>
+</body>
+</html>

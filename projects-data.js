@@ -13,6 +13,18 @@ window.PORTFOLIO_PROJECTS = [
         // Active custom domain mapped via CNAME to Render:
         liveUrl: "https://trade-dashboard.amanjha.in",
         featured: true
+    },
+    {
+        slug: "custom-crm-software",
+        category: "B2C Operations • React, TypeScript & PostgreSQL",
+        title: "Custom CRM Software",
+        summary: "Excel-style B2C operations CRM featuring spreadsheet-grade lead grids, column filtering, custom fields, Outlook/Google/Zoho email sync, WhatsApp & dialer workflows, and role-based analytics.",
+        impact: "Combines spreadsheet speed with multi-tenant SaaS access control, automated activity logging, product catalog tracking, and unified omnichannel follow-ups.",
+        tags: ["React", "TypeScript", "Node.js", "PostgreSQL", "Excel Grid"],
+        pagePath: "projects/custom-crm-software.html",
+        statusLabel: "Full-Stack System",
+        liveUrl: "",
+        featured: true
     }
 ];
 
@@ -33,8 +45,8 @@ window.renderProjectCards = function (containerId, options) {
                 .map((t) => `<span class="project-tag">${t}</span>`)
                 .join("");
             const statusBadge = p.liveUrl
-                ? '<span class="project-status live">Live App</span>'
-                : '<span class="project-status ready">Backend Ready</span>';
+                ? `<span class="project-status live">${p.statusLabel || "Live App"}</span>`
+                : `<span class="project-status ready">${p.statusLabel || "Full-Stack System"}</span>`;
             return `
             <article class="project-card">
                 <div>
