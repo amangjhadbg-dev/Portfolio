@@ -11,7 +11,7 @@ window.PORTFOLIO_PROJECTS = [
         pagePath: "projects/india-trade-dashboard.html",
         repoUrl: "https://github.com/amangjhadbg-dev/trade-dashboard",
         // Set your hosted Render/Railway URL below (e.g. "https://india-trade-dashboard.onrender.com") to embed live on amanjha.in:
-        liveUrl: "",
+        liveUrl: "https://trade-dashboard-34ea.onrender.com",
         featured: true
     }
 ];
